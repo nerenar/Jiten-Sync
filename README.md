@@ -6,7 +6,7 @@ An Anki add-on that automatically sends your Anki reviews to [jiten.moe](https:/
 
 Requires Anki 23.10 or newer.
 
-In Anki, go to Tools → Add-ons → Get Add-ons…, enter the add-on code *(to be added once published)*, and restart Anki.
+Install from [AnkiWeb](https://ankiweb.net/shared/info/1125348728): in Anki, go to Tools → Add-ons → Get Add-ons…, enter `1125348728`, and restart Anki.
 
 ## Quick start
 
