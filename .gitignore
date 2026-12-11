@@ -1,0 +1,9 @@
+# Written by Anki into the add-on folder (meta.json holds settings and the API key).
+jiten_sync/meta.json
+jiten_sync/user_files/
+
+__pycache__/
+*.pyc
+dist/
+local-accounts/
+jiten-backup-*.json
