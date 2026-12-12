@@ -24,7 +24,7 @@ Install from [AnkiWeb](https://ankiweb.net/shared/info/1125348728): in Anki, go 
 ## Good to know
 
 - Syncing is one-way (Anki → Jiten) and never modifies your Anki collection.
-- If a card's newest review is in Anki, Jiten takes Anki's schedule, including for words marked Mastered, Blacklisted, or Suspended on Jiten. Existing Jiten review history is kept, and cards are never removed from Jiten.
+- If a card's newest review is in Anki, Jiten takes Anki's schedule, including for words marked Mastered, Blacklisted, or Suspended on Jiten.
 - If multiple notes match the same Jiten word across your decks, only the most-reviewed one is synced so histories do not mix. Removing a retired deck from your synced decks or suspending an old duplicate lets your active card take over.
 - Not synced: new cards, suspended cards, cram answers (filtered decks with rescheduling off), Anki-only reschedules with no review, and undos made after a review was already synced.
 - If a note type has multiple cards (such as recognition and production), only the card you pick in deck settings is synced.
